@@ -1,0 +1,35 @@
+# Credentials and secrets
+.credentials.json
+*.local.json
+
+# Machine-specific
+settings-bak.json
+cache/
+debug/
+downloads/
+file-history/
+paste-cache/
+projects/
+session-env/
+shell-snapshots/
+stats-cache.json
+statsig/
+tasks/
+telemetry/
+todos/
+history.jsonl
+
+# Plugin caches
+plugins/cache/
+plugins/install-counts-cache.json
+plugins/marketplaces/
+
+# OS files
+.DS_Store
+*.swp
+*~
+
+# Editor files
+.idea/
+.vscode/
+*.sublime-*

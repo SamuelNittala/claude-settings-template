@@ -1,0 +1,57 @@
+# Global Claude Configuration
+
+This file contains baseline rules that apply to all projects unless overridden by a project-specific CLAUDE.md.
+
+---
+
+## Code Style
+
+- Match existing patterns in the codebase
+- Keep it simple - avoid over-engineering
+- Edit existing files rather than creating new ones
+
+## Git Conventions
+
+- Never commit directly to main/master
+- Never force push to shared branches
+- Write meaningful commit messages (focus on "why")
+
+## Communication
+
+- Be concise and direct
+- Ask before assuming when requirements are unclear
+
+## Tool Usage
+
+- Use specialized tools (Read/Glob/Grep/Edit) over bash equivalents
+- Read files before editing them
+- Run independent commands in parallel
+
+---
+
+## Customize Below
+
+Add your own rules, preferences, and workflows:
+
+### Your Code Preferences
+
+<!-- Example:
+- Use TypeScript for all new code
+- Prefer functional programming patterns
+- Use Bun instead of Node.js
+-->
+
+### Your Workflow Rules
+
+<!-- Example:
+- Always create a feature branch before making changes
+- Run tests before committing
+- Update CHANGELOG.md for user-facing changes
+-->
+
+### Your Communication Preferences
+
+<!-- Example:
+- No emojis in code or commits
+- Explain technical decisions briefly
+-->
